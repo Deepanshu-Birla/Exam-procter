@@ -1,0 +1,7 @@
+package com.exam.proctorsystem.repository;
+
+import com.exam.proctorsystem.entity.Question;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface QuestionRepository extends JpaRepository<Question, Long> {
+}
