@@ -630,12 +630,4 @@ Use this project documentation as the technical reference and organize the acade
 
 When generating the report, distinguish implemented functionality from proposed future enhancements. Do not describe Cloudflare R2, exam access passwords, email OTP delivery, facial recognition, or gaze tracking as completed features based on this version of the source.
 
-## 21. Prompt for Generating the Project Report
-
-You can provide this README and the complete source-code ZIP to a report-writing AI with the following instruction:
-
-> Prepare a detailed, formal academic project report for **ExamProctor — Online Examination and Proctoring System**. Treat the supplied source code and README as the primary evidence. Explain the problem statement, objectives, scope, requirements, feasibility, architecture, module design, database entities and relationships, API endpoints, authentication and authorization, examination workflow, browser-based proctoring workflow, video-chunk upload/storage, scoring, testing scenarios, limitations, and future scope. Include clear text descriptions of the UML diagrams and ER diagram that should be drawn. Use formal academic English, consistent chapter numbering, tables where appropriate, and figure/table captions. Do not invent test results, screenshots, deployment details, performance measurements, or features. Clearly label proposed features as future scope. In particular, the current source uses local filesystem video storage, has no exam-specific access password, does not integrate Cloudflare R2 or email OTP delivery, uses COCO-SSD person detection rather than facial recognition, and automatically scores MCQs only. If information is missing, write “Not specified in the supplied implementation” rather than guessing. Add placeholders for institution name, student details, supervisor, academic session, and screenshots where required.
-
----
-
 **Documentation status:** Prepared from the contents of the supplied `ExamProctor.zip` archive. The README describes the code as supplied and does not certify that the application has been fully tested or deployed in a production environment.
